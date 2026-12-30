@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PakShorts</string>
+    <string name="category_all">All</string>
+    <string name="category_pashto">Pashto</string>
+    <string name="category_talent_star">Talent Star</string>
+    <string name="category_village_life">Village Life</string>
+    <string name="category_learn_60">Learn 60</string>
+    <string name="category_funny_pk">Funny Clips PK</string>
+</resources>

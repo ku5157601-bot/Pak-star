@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer glow ring -->
+    <path
+        android:pathData="M54,26 A28,28 0 1 0 54,82 A28,28 0 1 0 54,26"
+        android:strokeWidth="3"
+        android:strokeColor="#00E676" />
+    <!-- Gradient Play Triangle -->
+    <path android:pathData="M48,39 L68,54 L48,69 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="39"
+                android:endX="68"
+                android:endY="69"
+                android:type="linear">
+                <item android:color="#00FFA2" android:offset="0.0" />
+                <item android:color="#FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Talent Star Badge top-right -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M73,32 L74.8,36.5 L79.5,36.8 L75.8,39.9 L77,44.5 L73,42 L69,44.5 L70.2,39.9 L66.5,36.8 L71.2,36.5 Z" />
+    <!-- Equalizer soundwaves at bottom -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M40,75 L42,75 L42,79 L40,79 Z M46,73 L48,73 L48,79 L46,79 Z M52,71 L54,71 L54,79 L52,79 Z M58,73 L60,73 L60,79 L58,79 Z M64,75 L66,75 L66,79 L64,79 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "PakShorts",
+  "description": "Short vertical video platform featuring Pashto videos, Talent Star competitions, Village Life, Funny Clips PK, and Learn 60.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
